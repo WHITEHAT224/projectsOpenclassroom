@@ -1,0 +1,115 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/*Contenu Centré*/
+.heroContent {
+  max-width: 800px;
+  text-align: center;
+  color: white;
+}
+/* titre principal */
+.heroTitle{
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+.highlight{
+  color: #ffd700;
+  display: block;
+}
+/* Sous titre */
+.heroSubtitle{
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  opacity: 0.9;
+}
+/* 
+Description */
+.heroDescription{
+  font-size: 1.125rem;
+  margin-bottom: 2.5rem;
+  opacity: 0.85;
+  line-height: 1.8;
+}
+
+/* conteneur des button */
+.heroButtons{
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn{
+  padding: 0.875rem 2rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btnPrimary{
+    background-color: white;
+    color: #364AB0;
+}
+
+.btnPrimary:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.btnSecondary{
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btnSecondary:hover{
+  background-color: white;
+  color: #364AB0;
+  transform: translateY(-2px);
+}
+
+.tagsContainer{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+
+
+
+/* Responsive : mobile */
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.25rem;
+  }
+
+  .heroDescription {
+    font-size: 1rem;
+  }
+
+  .heroButtons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
